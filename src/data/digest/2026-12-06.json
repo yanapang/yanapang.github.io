@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T11:52:22.238490+09:00",
+  "articles": [
+    {
+      "source": "OpenAI Blog",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published": "2026-12-05",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+    }
+  ]
+}
