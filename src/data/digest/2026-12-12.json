@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T20:36:11.399958+09:00",
+  "articles": [
+    {
+      "source": "Hugging Face Blog",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "published": "2026-12-11",
+      "summary": ""
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "published": "2026-12-11",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published": "2026-12-11",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "published": "2026-12-11",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+    }
+  ]
+}
