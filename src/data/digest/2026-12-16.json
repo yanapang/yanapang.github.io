@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T00:50:49.691137+09:00",
+  "articles": [
+    {
+      "source": "토스 기술 블로그",
+      "title": "폭발하는 수요를 감당하는 토스증권 LLM 게이트웨이 구축기",
+      "url": "https://toss.tech/article/securities-llm-gateway",
+      "published": "2026-12-15",
+      "summary": "클라우드 LLM 호출을 직접 운영하는 게이트웨이 한 곳으로 모은 방법과, 게이트웨이와 클라우드 모델이 멈출 수 있다는 전제로 대비해 온 과정을 소개해요."
+    },
+    {
+      "source": "토스 기술 블로그",
+      "title": "같은 파일을 몇 ms 차이로 열고 닫았을 뿐인데: 2년 묵은 NFS 타임아웃 추적기",
+      "url": "https://toss.tech/article/nfs-open-close-timeout",
+      "published": "2026-12-15",
+      "summary": "리눅스 커널과 NAS가 파일의 '열림'을 서로 다르게 기억하는 순간을 찾아내고, 락 하나로 타임아웃을 0건으로 만든 과정을 공유합니다."
+    },
+    {
+      "source": "네이버 D2",
+      "title": "선제 대응 3년 차 - 네이버가 양자내성암호로 전환해 온 과정",
+      "url": "https://d2.naver.com/helloworld/8385956",
+      "published": "",
+      "summary": "2026년 12월 초 미국 정부와 빅테크가 지금의 공개키 암호를 대체할 양자내성암호(Post-Quantum Cryptography, PQC)로의 전환을 서두르자는 발표를 잇달아 냈습니다. AI 기업들은 인터넷에서 사용되는 일부 암호의 수학적 약점을 발견해 미국 정부에 알렸다고 밝히기도 했습니다. 약점의 정체는 아직 밝혀지지 않았지만 결론은 같습니다. 양자내성암호로의 전환을 서둘러야 한다는 것입니다. 네이버는 이 발표들보다 열 달 넘게 앞선 2026년 1월부터 주요 서비스의 HTTPS 연결에 양자내성암호 키 교환을 적용해 운영하고…"
+    },
+    {
+      "source": "카카오 기술 블로그",
+      "title": "AI Native 조직으로 가는 길 ― 오늘의 문서가 내일 AI의 지식이 되기까지",
+      "url": "https://tech.kakao.com/posts/855",
+      "published": "2026-12-14",
+      "summary": "1. 개요 첫 번째 글에서는 DBaaS를 구축하는 조직이 AI Native DBaaS 구축을 위해 어떤 고민을 하고 어떤 선택을 했는지를 설명했습니다. 이제부터는 그 로드맵 위에 실제 어떤 일들을 진행했는지를 설명하려고 합니다. AI Native 조직으로 나가기 위해 업무 프로세스를 어떻게 변경하고 그 위에 Knowledge Base를 구축했는지 공유하고자 합니다. Knowledge Base를 구축하는 것은 다른 시스템을 구축하는 것과 많이 달랐습니다..."
+    },
+    {
+      "source": "카카오 기술 블로그",
+      "title": "AI Native 조직으로 가는 길 ― 변화하기 위한 준비과정",
+      "url": "https://tech.kakao.com/posts/854",
+      "published": "2026-12-14",
+      "summary": "1. 개요 AI 기술 변화를 바라보는 IT 업계의 많은 직장인들은 지금도 고민이 많은 생활을 하고 있을 것이라고 생각합니다. 카카오에서 DBaaS를 구축하는 조직의 조직장 중 한 명으로서 저도 많은 고민이 있고, 현재를 살아가는 인간으로서도 많은 고민이 있습니다. 답을 찾았다고 생각했다가도 너무나 빠르게 변화하는 기술에 찾은 답이 맞는지 다시 고민이 되기도 합니다. 저를 비롯한 다른 많은 분들도 조직/사회/가족의 일원으로서 저와 비슷한 고민을 많이 하..."
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "published": "2026-12-15",
+      "summary": ""
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "published": "2026-12-15",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "published": "2026-12-15",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "published": "2026-12-14",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "published": "2026-12-14",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "published": "2026-12-14",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "published": "2026-12-14",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+    }
+  ]
+}
