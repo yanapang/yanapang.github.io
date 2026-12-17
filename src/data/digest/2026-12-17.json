@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T10:58:30.950579+09:00",
+  "articles": [
+    {
+      "source": "Hugging Face Blog",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "published": "2026-12-16",
+      "summary": ""
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "published": "2026-12-16",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "published": "2026-12-16",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "published": "2026-12-16",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+    }
+  ]
+}
