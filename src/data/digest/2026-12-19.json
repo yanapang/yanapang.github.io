@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T09:57:26.690840+09:00",
+  "articles": [
+    {
+      "source": "토스 기술 블로그",
+      "title": "페이퍼 제로 #2: 개발 없이 만드는 접수 화면",
+      "url": "https://toss.tech/article/paper-zero-2",
+      "published": "2026-12-18",
+      "summary": "고객이 종이에 손으로 써서 내던 접수를 앱으로 옮기려고, 노코드 도구 '고객접수메이커'를 만들며 내린 결정을 소개해요."
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "published": "2026-12-18",
+      "summary": ""
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "published": "2026-12-18",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published": "2026-12-18",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published": "2026-12-18",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published": "2026-12-18",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "published": "2026-12-18",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "published": "2026-12-18",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+    }
+  ]
+}
