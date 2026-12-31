@@ -19,8 +19,13 @@ export function getDigestByDate(date: string): DigestEntry | null {
   return JSON.parse(fs.readFileSync(filePath, 'utf-8')) as DigestEntry;
 }
 
+// Latest day that has articles; falls back to the newest day when every day is empty
 export function getLatestDigest(): DigestEntry | null {
   const dates = getDigestDates();
   if (dates.length === 0) return null;
+  for (const date of dates) {
+    const digest = getDigestByDate(date);
+    if (digest && digest.articles.length > 0) return digest;
+  }
   return getDigestByDate(dates[0]);
 }
