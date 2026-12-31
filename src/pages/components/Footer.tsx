@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="footer-content">
           <div className="footer-about">
             <h3>Yana&apos;s Blog</h3>
-            <p>A personal blog where I share my journey and insights on web development and technology. Thanks for stopping by!</p>
+            <p>백엔드와 플랫폼 개발에서 겪은 문제와 판단을 기록하는 블로그입니다.</p>
           </div>
           <div className="footer-links">
             <h4>Quick Links</h4>

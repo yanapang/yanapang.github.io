@@ -14,7 +14,7 @@ export const getStaticProps: GetStaticProps = async () => {
   const { getLatestDigest, getDigestDates } = require('@/lib/digest-server');
   const latest: DigestEntry | null = getLatestDigest();
   const allDates: string[] = getDigestDates();
-  const archiveDates = latest ? allDates.slice(1) : allDates;
+  const archiveDates = latest ? allDates.filter((date) => date < latest.date) : allDates;
 
   return { props: { latest: latest ?? null, archiveDates } };
 };
