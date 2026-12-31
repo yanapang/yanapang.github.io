@@ -21,7 +21,7 @@ export default function About() {
             />
             <h1 className="about-hero-title">Hi, I&apos;m Yana</h1>
             <p className="about-hero-subtitle">
-              A passionate developer on a journey to build beautiful, functional, and user-centric web experiences.
+              백엔드를 중심으로 화면과 배포까지 직접 만드는 소프트웨어 엔지니어입니다.
             </p>
           </div>
         </div>
@@ -34,10 +34,19 @@ export default function About() {
 
             {/* My Journey Section */}
             <div className="mb-5 text-center">
-              <h2 className="about-section-title">My Journey</h2>
+              <h2 className="about-section-title">What I Do</h2>
               <div className="prose lg:prose-xl mx-auto mt-5 text-gray-600">
                 <p>
-                  From my first &quot;Hello, World!&quot; to architecting complex applications, my fascination with technology has been a constant driving force. I believe in the power of code to solve real-world problems and create meaningful connections. This blog is my space to document my learnings, share my insights, and connect with fellow tech enthusiasts. I&apos;m always exploring new technologies, refining my skills, and striving to write clean, efficient, and maintainable code. It&apos;s a journey of continuous growth, and I&apos;m excited to share it with you.
+                  기업용 클라우드 제품에서 Kubernetes 기반 CI/CD 플랫폼의 백엔드를 개발하고, 개인 프로젝트는 AI 코딩 도구로 기획부터 AWS 배포까지 진행합니다.
+                </p>
+                <p>
+                  <strong>여러 Pod에 걸친 파이프라인 중단</strong>: Redis로 중단 요청을 공유하고, 실행 제한 시간과 중단 신호의 만료 시간을 연동했습니다.
+                </p>
+                <p>
+                  <strong>외부 조회 실패와 삭제 구분</strong>: Kubernetes 상태 조회가 실패하면 마지막 상태를 유지하고 재시도 간격을 늘려, 조회 실패를 삭제로 오인하지 않게 했습니다.
+                </p>
+                <p>
+                  <strong>Istio 사이드카 환경의 빌드·테스트 결과 판정</strong>: Job에 선언된 작업 컨테이너를 기준으로 판정해, 개발 환경의 테스트 실행 성공률이 14%에서 79%로 올랐습니다.
                 </p>
               </div>
             </div>
