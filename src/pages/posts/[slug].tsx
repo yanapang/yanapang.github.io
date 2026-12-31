@@ -20,7 +20,7 @@ export default function Post({ postData }: any) {
   return (
     <>
       <Head>
-        <title>{postData.title} | Yana&apos;s Blog</title>
+        <title>{`${postData.title} | Yana's Blog`}</title>
         {postData.description && <meta name="description" content={postData.description} />}
         <meta property="og:title" content={postData.title} />
         {postData.description && <meta property="og:description" content={postData.description} />}
