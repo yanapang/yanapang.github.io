@@ -22,7 +22,7 @@ export default function Home({ allPostsData }: { allPostsData: Post[] }) {
       <section className="hero-section">
         <div className="container mx-auto px-6 py-5 text-center">
           <h1 className="hero-title">Welcome to Yana&apos;s Blog</h1>
-          <p className="hero-subtitle">Thoughts, experiences, and insights from a developer&apos;s journey</p>
+          <p className="hero-subtitle">백엔드와 플랫폼을 만들며 겪은 문제와 그때의 판단을 기록합니다.</p>
           <div className="hero-buttons">
             <Link href="/posts" className="btn-primary">Read Posts</Link>
             <Link href="/about" className="btn-secondary">About Me</Link>
